@@ -6,8 +6,8 @@ setup(
     packages=find_packages(),
     include_package_data=True,
     install_requires=[
-        "Flask==2.0.2",
-        "requests==2.26.0",
+        "Flask==2.2.5",
+        "requests==2.32.4",
         "pytest==6.2.5",
         "Flask-Session==0.4.0",
     ],
